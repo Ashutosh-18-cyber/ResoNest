@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ResoNest - Years</title>
+    <link rel="stylesheet" href="/styleY.css">
+</head>
+<body>
+<nav th:replace="fragments/Navigation"></nav>
+
+<!-- Heading -->
+<section class="header">
+    <h1>Select Year</h1>
+    <p>Choose your academic year to access materials</p>
+</section>
+
+<!-- Year Cards -->
+<section class="years-container">
+
+    <div class="year-card">
+        <div class="course-icon">💼</div>
+        <h2>1st Year</h2>
+        <p>Basics, foundational subjects & notes</p>
+        <a th:href="@{/msem1,2}" class="resource-button"> > </a>
+    </div>
+
+    <div class="year-card">
+        <div class="course-icon">💼</div>
+        <h2>2nd Year</h2>
+        <p>Core subjects and previous papers</p>
+        <a th:href="@{/msem3,4}" class="resource-button"> > </a>
+    </div>
+
+
+
+</section>
+
+</body>
+</html>

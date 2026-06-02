@@ -1,10 +1,27 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
+<html lang="en" xmlns:th="http://thymeleaf.org">
+<head th:fragment="myNav">
     <meta charset="UTF-8">
     <title>Title</title>
+    <link rel="stylesheet" href="/style.css">
 </head>
 <body>
+
+<nav class="navbar">
+    <div class="container">
+        <div class="nav-container">
+            <a th:href="@{/home}" class="logo">ResoNest</a>
+            <ul class="nav-links">
+                <li><a th:href="@{/home}">Home</a></li>
+                <li><a th:href="@{/courses}">Courses</a></li>
+                <li><a th:href="@{/resources}">Resources</a></li>
+                <li><a th:href="@{/contact}">Contact</a></li>
+                <li><a class="cta-button" style="padding: 6px 25px;" th:href="@{/login}">Login</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
 
 </body>
 </html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ResoNest - Subjects</title>
+    <link rel="stylesheet" href="/styleSub.css">
+</head>
+<body>
+<nav th:replace="fragments/Navigation"> </nav>
+
+<!-- Header -->
+<section class="header">
+    <h1>Subjects</h1>
+    <p>Select a subject to access notes, PYQs, and syllabus</p>
+</section>
+
+<!-- Subjects Grid -->
+<section class="subjects-container">
+
+    <div class="subject-card">
+        <h2>Software Engineering</h2>
+        <p>Notes, PYQs & important topics</p>
+        <a href="#">Explore</a>
+    </div>
+
+    <div class="subject-card">
+        <h2>SPM</h2>
+        <p>Concepts, notes & previous papers</p>
+        <a th:href="@{/spm}">Explore</a>
+    </div>
+
+    <div class="subject-card">
+        <h2>Compiler Design</h2>
+        <p>SQL, DBMS notes & PYQs</p>
+        <a th:href="@{/cd}">Explore</a>
+    </div>
+
+    <div class="subject-card">
+        <h2>Data Compression</h2>
+        <p>Protocols, models & questions</p>
+        <a href="#">Explore</a>
+    </div>
+
+    <div class="subject-card">
+        <h2>Computer Networks</h2>
+        <p>Design, SDLC & resources</p>
+        <a th:href="@{/cn}">Explore</a>
+    </div>
+
+    <div class="subject-card">
+        <h2>COI</h2>
+        <p>Algorithms, notes & examples</p>
+        <a href="#">Explore</a>
+    </div>
+
+    <div class="subject-card">
+        <h2>Machine Learning</h2>
+        <p>Algorithms, notes & examples</p>
+        <a href="#">Explore</a>
+    </div>
+
+    <div class="subject-card">
+        <h2>Social Media Analytics & Data Analytics</h2>
+        <p>Algorithms, notes & examples</p>
+        <a href="#">Explore</a>
+    </div>
+
+</section>
+
+</body>
+</html>

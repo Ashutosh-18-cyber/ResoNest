@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<nav th:replace="fragments/Navigation"> </nav>
+
+<section id="courses" class="section">
+    <div class="container">
+        <h2 class="section-title">Select Courses</h2>
+        <div class="courses-grid">
+            <div class="course-card">
+                <div class="course-icon">🎓</div>
+                <h3>B.Tech</h3>
+                <p>Complete study materials for all B.Tech semesters and specializations.</p>
+                <a th:href="@{/byears}" class="resource-button"> > </a>
+            </div>
+            <div class="course-card">
+                <div class="course-icon">💼</div>
+                <h3>MBA</h3>
+                <p>Comprehensive resources for MBA curriculum across all specializations.</p>
+                <a th:href="@{/myears}" class="resource-button"> > </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+</body>
+</html>

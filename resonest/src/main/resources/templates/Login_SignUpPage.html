@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ResoNest - Login / Signup</title>
+    <link rel="stylesheet" href="/styleLog.css">
+
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Hidden radio buttons -->
+    <input type="radio" name="toggle" id="login" checked>
+    <input type="radio" name="toggle" id="signup">
+
+    <!-- Logo -->
+    <div class="logo">
+        ResoNest
+    </div>
+
+    <!-- Toggle -->
+    <div class="toggle">
+        <label for="login">Login</label>
+        <label for="signup">Sign Up</label>
+    </div>
+
+    <!-- Forms -->
+    <div class="forms">
+
+        <!-- Login Form -->
+        <form class="form login-form" action="/login" method="post">
+
+            <!-- ERROR MESSAGE -->
+            <p style="color:red;" th:if="${error}" th:text="${error}"></p>
+
+
+            <input type="email" name="email" placeholder="Email" required>
+            <input type="password" name="password" placeholder="Password" required>
+            <button class="btn">Login</button>
+
+            <div class="switch-text">
+                Don’t have an account?
+                <label for="signup">Sign Up</label>
+            </div>
+        </form>
+
+        <!-- Signup Form -->
+        <form action="/formData" method="post" id="sign" class="form signup-form">
+            <input type="text" placeholder="Username" name="userName" required>
+            <input type="email" placeholder="Email" name="email" required>
+            <input type="password" placeholder="Password" name="password" required>
+
+            <button class="btn">Sign Up</button>
+
+            <div class="switch-text">
+                Already have an account?
+                <label for="login">Login</label>
+            </div>
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ResoNest - Resources</title>
+    <link rel="stylesheet" href="/individualSub.css">
+</head>
+<body>
+<nav th:replace="fragments/Navigation"> </nav>
+
+<!-- Header -->
+<section class="header">
+    <h1>Computer Networks</h1>
+    <p>Download Notes, PYQs and Syllabus</p>
+</section>
+
+<!-- Resources -->
+<section class="resources-container">
+
+    <!-- Notes -->
+    <div class="resource-card"  >
+        <h2>📘 Notes</h2>
+
+        <div class="file">
+            <span>Notes</span>
+            <a th:href="@{/files/CN_Notes.pdf}" target="_blank" class="btn-preview">Preview &#128064</a>
+            <a th:href="@{/files/CN_Notes.pdf}" download>Download</a>
+        </div>
+
+    </div>
+
+    <!-- PYQs -->
+    <div class="resource-card">
+        <h2>📄 Previous Year Papers</h2>
+
+        <div class="file">
+            <span>2024 Paper</span>
+            <a href="#" target="_blank" class="btn-preview">Preview &#128064</a>
+            <a href="#" download>Download</a>
+        </div>
+
+        <div class="file">
+            <span>2023 Paper</span>
+            <a href="#" target="_blank" class="btn-preview">Preview &#128064</a>
+            <a href="#" download>Download</a>
+        </div>
+
+        <div class="file">
+            <span>2022 Paper</span>
+            <a href="#" target="_blank" class="btn-preview">Preview &#128064</a>
+            <a href="#" download>Download</a>
+        </div>
+
+        <div class="file">
+            <span>2021 Paper</span>
+            <a href="#" target="_blank" class="btn-preview">Preview &#128064</a>
+            <a href="#" download>Download</a>
+        </div>
+
+        <div class="file">
+            <span>2020 Paper</span>
+            <a href="#" target="_blank" class="btn-preview">Preview &#128064</a>
+            <a href="#" download>Download</a>
+        </div>
+
+    </div>
+
+    <!-- Syllabus -->
+    <div class="resource-card">
+        <h2>📑 Syllabus</h2>
+
+        <div class="file">
+            <span>Full Syllabus</span>
+            <a href="#" target="_blank" class="btn-preview">Preview &#128064</a>
+            <a href="#" download>Download</a>
+        </div>
+
+    </div>
+
+</section>
+
+</body>
+</html>

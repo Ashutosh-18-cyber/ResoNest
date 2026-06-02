@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ResoNest - Semester</title>
+    <link rel="stylesheet" href="/styleSem.css">
+</head>
+<body>
+<nav th:replace="fragments/Navigation"> </nav>
+
+<!-- Heading -->
+<section class="header">
+    <h1>Select Semester</h1>
+    <p>Choose your semester to explore subjects and resources</p>
+</section>
+
+<!-- Semester Cards -->
+<section class="semester-container">
+
+    <div class="semester-card">
+        <h2>Semester 7</h2>
+        <p>Introductory subjects and materials</p>
+        <a th:href="@{/bsub7}" class="resource-button"> > </a>
+    </div>
+
+    <div class="semester-card">
+        <h2>Semester 8</h2>
+        <p>Core subjects and previous papers</p>
+        <a th:href="@{/bsub8}" class="resource-button"> > </a>
+    </div>
+
+</section>
+
+</body>
+</html>

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" xmlns:th="http://thymeleaf.org">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,20 +8,7 @@
 </head>
 <body>
 <!-- === NAVBAR === -->
-<nav class="navbar">
-    <div class="container">
-        <div class="nav-container">
-            <a href="ResoNest.html" class="logo">ResoNest</a>
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#courses">Courses</a></li>
-                <li><a href="#resources">Resources</a></li>
-                <li><a href="#contact">Contact</a></li>
-                <li><a class="button" href="#contact">Login</a></li>
-            </ul>
-        </div>
-    </div>
-</nav>
+<nav th:replace="fragments/Navigation"></nav>
 
 <!-- === HERO SECTION === -->
 <section id="home" class="hero">
@@ -60,19 +47,19 @@
                 <div class="resource-icon">📚</div>
                 <h3>Notes</h3>
                 <p>Handwritten and typed notes for all subjects</p>
-                <a href="#" class="resource-button">Access Notes</a>
+                <a th:href="@{/courses}" class="resource-button">Access Notes</a>
             </div>
             <div class="resource-card">
                 <div class="resource-icon">📄</div>
                 <h3>PYQs</h3>
                 <p>Previous Year Question Papers with solutions</p>
-                <a href="#" class="resource-button">View PYQs</a>
+                <a th:href="@{/courses}" class="resource-button">View PYQs</a>
             </div>
             <div class="resource-card">
                 <div class="resource-icon">📋</div>
                 <h3>Syllabus</h3>
                 <p>Latest syllabus for all semesters</p>
-                <a href="#" class="resource-button">Download Syllabus</a>
+                <a th:href="@{/courses}" class="resource-button">Download Syllabus</a>
             </div>
         </div>
     </div>
@@ -87,7 +74,7 @@
                 <h3>Need Help?</h3>
                 <p>Have questions about resources or need specific materials? Drop us a message!</p>
                 <p><strong>Email:</strong> support@resonest.com</p>
-                <p><strong>Phone:</strong> +91 98765 43210</p>
+                <p><strong>Phone:</strong> +91 96218 79940</p>
             </div>
             <form class="contact-form">
                 <div class="form-group">

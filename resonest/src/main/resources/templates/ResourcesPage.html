@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<nav th:replace="fragments/Navigation"> </nav>
+
+<!-- === RESOURCES SECTION === -->
+<section id="resources" class="section2">
+    <div class="container">
+        <h2 class="section-title2">Study Resources</h2>
+        <div class="resources-grid">
+            <div class="resource-card">
+                <div class="resource-icon">📚</div>
+                <h3>Notes</h3>
+                <p>Handwritten and typed notes for all subjects</p>
+                <a th:href="@{/courses}" class="resource-button">Access Notes</a>
+            </div>
+            <div class="resource-card">
+                <div class="resource-icon">📄</div>
+                <h3>PYQs</h3>
+                <p>Previous Year Question Papers with solutions</p>
+                <a th:href="@{/courses}" class="resource-button">View PYQs</a>
+            </div>
+            <div class="resource-card">
+                <div class="resource-icon">📋</div>
+                <h3>Syllabus</h3>
+                <p>Latest syllabus for all semesters</p>
+                <a th:href="@{/courses}" class="resource-button">Download Syllabus</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+</body>
+</html>
