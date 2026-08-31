@@ -79,6 +79,11 @@ public class MyAppController {
         return "ContactPage";
     }
 
+    @GetMapping("/")
+    public String index() {
+        return "redirect:/login";
+    }
+
     @GetMapping("/login")
     public String login_signupPage(){
 
