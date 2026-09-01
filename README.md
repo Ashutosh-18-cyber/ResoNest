@@ -1,4 +1,4 @@
-ResoNest – Resource Nest
+**ResoNest – Resource Nest**
 
 ResoNest is an educational platform designed to help college students access academic resources such as previous-year question papers, notes, syllabus, and semester-wise study material in one place.
 
